@@ -1,6 +1,6 @@
 {
   "resource": "JM-VoiceMarker",
-  "version": "1.0.0",
-  "changelog": "Initial release",
+  "version": "1.1.0",
+  "changelog": "Fixed the visual marker not showing * Minor Improvements * Minor Adjustments",
   "download": "https://portal.cfx.re/assets/granted-assets"
 }
